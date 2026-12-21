@@ -35,41 +35,7 @@
 - [Recharts](https://recharts.org/) — графики
 - [lucide-react](https://lucide.dev/) — иконки
 
-## Структура проекта
 
-```text
-focusflow/
-├── .github/workflows/build.yml   # CI-сборка Windows + Linux
-├── src-tauri/                     # Rust / Tauri
-│   ├── capabilities/default.json  # разрешения Tauri
-│   ├── icons/                     # иконки приложения
-│   ├── src/lib.rs                 # запуск приложения + трей
-│   ├── src/main.rs                # точка входа
-│   ├── Cargo.toml
-│   └── tauri.conf.json
-├── src/
-│   ├── components/                # UI-компоненты
-│   │   ├── Dashboard.tsx
-│   │   ├── HistoryView.tsx
-│   │   ├── SettingsModal.tsx
-│   │   ├── Sidebar.tsx
-│   │   ├── TimerView.tsx
-│   │   └── ui.tsx
-│   ├── hooks/                     # логика таймера и данных
-│   │   ├── useAppData.ts
-│   │   └── useTimer.ts
-│   ├── lib/                       # типы, хранилище, утилиты
-│   │   ├── notify.ts
-│   │   ├── stats.ts
-│   │   ├── storage.ts
-│   │   ├── types.ts
-│   │   └── utils.ts
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── styles.css
-├── package.json
-└── README.md
-```
 
 ## Требования для разработки
 
